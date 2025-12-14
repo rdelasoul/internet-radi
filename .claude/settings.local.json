@@ -6,7 +6,12 @@
       "Bash(npx quartz sync)",
       "Bash(git branch -m main v4)",
       "Bash(git push -u origin v4)",
-      "Bash(git push origin --delete main)"
+      "Bash(git push origin --delete main)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push)"
     ],
     "deny": [],
     "ask": []
