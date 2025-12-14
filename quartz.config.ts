@@ -8,12 +8,14 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Quartz 4",
+    pageTitle: "radibaboe.com",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
-      provider: "plausible",
+      provider: "umami",
+      websiteId: "7dceb876-3b9b-4b97-a47f-aa328e146a32",
+      host: "https://umami-one-gilt.vercel.app",
     },
     locale: "en-US",
     baseUrl: "radibaboe.com",
